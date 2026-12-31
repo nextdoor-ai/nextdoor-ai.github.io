@@ -1,35 +1,29 @@
-# Business Jekyll Theme
+# 넥스트도어 홈페이지
 
-Business Jekyll Theme is a theme that is designed to be used for small and medium business. It is designed by a team from [Technext](https://github.com/technext/). The theme is then ported over by [Melvin Ch'ng](http://melvinchng.github.io) for Jekyll support. The original source code can be obainted from Technext's [repository](https://github.com/technext/office)
+GitHub Pages로 운영하는 회사 홈페이지입니다. `master`에 반영되면 [thenextdoor.co.kr](https://thenextdoor.co.kr)에 배포됩니다.
 
-Unlike most Jekyll Themes, Business Jekyll Theme is not meant to be a single page theme. This theme is a package that you can use for your business website or promote certain project. I reorganized all the files and make it Jekyll friendly.
+## 구성
 
-Big thanks to the creator of Office as this theme would not be possible without their hard work! You are always welcome to contribute to this repository to make it better!
+- `/` 메인
+- `/about/` 회사소개
+- `/service/` 사업영역
+- `/tech/` 기술
+- `/news/` 소식
+- `/career/` 채용
+- `/contact/` 문의
 
-**Example Site**
-- [Business Jekyll Theme](https://business-jekyll-theme.github.io)
+## 소식 추가
 
-**Example Site From The Original Creator**
-- [Office Template](http://demo.themewagon.com/preview/office-responsive-multipage-bootstrap-template)
+1. `news/` 아래에 새 폴더를 만듭니다. 예: `news/example-2027/`
+2. 기존 소식 페이지(`news/blockcare-launch/index.html`)를 복사해 `index.html`을 만듭니다.
+3. 제목, 날짜, 본문, 이미지를 수정합니다.
+4. `news/index.html`과 메인 `index.html`의 소식 목록에 카드를 추가합니다.
+5. 이미지는 `img/news/`에 넣습니다.
 
-## Feature
-- Responsive layout
-- CSS Framework - Bootstrap 3
-- Beautiful icons by Fontawesome
-- Clean, simple and elegant
-- Multi page Template
-- Well commented and structured coding
-- Easy to use
-- It's Free!
+## 로컬 확인
 
-## Note
-I removed certain features from the original theme packages as we do not really need it. I modified the original source code slightly to make it more mobile friendly and reusable. 
+```bash
+python3 -m http.server 8000
+```
 
-## Installation
-1. For first time user, you have to install Ruby and Rails. If you do not have Ruby on Rails installed, you may follow [this tutorial](http://melvinchng.github.io/rails/RubyOnRailsInstallation.html) that I wrote for Windows, Linux, and MacOS (installation videos are included).
-2. Install Jekyll by using the command `gem install jekyll`.
-3. Start your localhost server by using the command `jekyll serve`. Make sure that you are at the root directory of your folder before using this command.
-4. Your site should be accessible at `localhost:4000`.
-5. For additional information about Jekyll, refer to the [official website](http://jekyllrb.com/). 
-
-## Enjoy!
+브라우저에서 `http://localhost:8000`을 엽니다.

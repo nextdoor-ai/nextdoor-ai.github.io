@@ -1,6 +1,2 @@
-User-Agent : *
-Disallow : /
-
-User-Agent : Googlebot
-User-Agent : Yeti
-Allow : /
+User-Agent: *
+Allow: /

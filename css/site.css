@@ -303,7 +303,8 @@ h1, h2, h3 { letter-spacing: -0.03em; line-height: 1.3; }
 .article-body p { color: #334155; }
 .article-demo {
   margin: 28px 0;
-  max-width: 320px;
+  width: 160px;
+  max-width: 50%;
 }
 .article-demo video {
   display: block;

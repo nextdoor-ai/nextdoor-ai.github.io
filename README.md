@@ -1,6 +1,6 @@
 # 넥스트도어 홈페이지
 
-GitHub Pages로 운영하는 회사 홈페이지입니다. `master`에 반영되면 [thenextdoor.co.kr](https://thenextdoor.co.kr)에 배포됩니다.
+GitHub Pages로 운영하는 회사 홈페이지입니다. `master`에 반영되면 [nextdoor-ai.github.io](https://nextdoor-ai.github.io)에 배포됩니다.
 
 ## 구성
 
